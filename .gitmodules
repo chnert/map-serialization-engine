@@ -1,0 +1,3 @@
+[submodule "modules/map-generator"]
+	path = modules/map-generator
+	url = https://github.com/chnert/map-generator.git
